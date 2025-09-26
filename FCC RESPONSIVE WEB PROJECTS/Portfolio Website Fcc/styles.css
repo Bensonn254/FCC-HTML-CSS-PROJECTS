@@ -1,0 +1,78 @@
+/* Portfolio Website Styles */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#welcome-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f5f5f5;
+}
+
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #fff;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+#navbar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 1em;
+  justify-content: center;
+  gap: 2em;
+}
+
+#navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+#navbar a:hover {
+  color: #007bff;
+}
+
+#projects {
+  padding: 4em 1em 2em 1em;
+  background: #fff;
+  min-height: 60vh;
+}
+
+.project-tile {
+  background: #e9ecef;
+  padding: 2em;
+  margin: 1em auto;
+  max-width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  text-align: center;
+}
+
+#contact {
+  padding: 4em 1em 2em 1em;
+  background: #f5f5f5;
+  min-height: 30vh;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  #navbar ul {
+    flex-direction: column;
+    gap: 1em;
+  }
+  .project-tile {
+    padding: 1em;
+    max-width: 95%;
+  }
+}
